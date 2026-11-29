@@ -37,7 +37,7 @@
 
 <!-- CONTRIBUTIONS:START -->
 
-我在 **20 个公开仓库**中提交了 [**244 个 PR**](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)，其中 [**119 个已合并**](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 且 Stars 超过 5 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。
+我在 **20 个公开仓库**中提交了 [**244 个 PR**](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)，其中 [**119 个已合并**](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)。下表展示按 Stars 排名前 9 的仓库；单仓 PR 数包含开启、已合并和未合并关闭的 PR。
 
 | 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |
 | --- | ---: | ---: | ---: | --- |

@@ -122,7 +122,7 @@ def render(prs, username):
     all_public_search = quote_plus(f"is:pr is:public author:{username} -user:{username}")
     merged_public_search = quote_plus(f"is:pr is:public is:merged author:{username} -user:{username}")
     lines = [
-        f"我在 **{len(repositories)} 个公开仓库**中提交了 [**{total_prs} 个 PR**](https://github.com/search?q={all_public_search}&type=pullrequests)，其中 [**{total_merged} 个已合并**](https://github.com/search?q={merged_public_search}&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 且 Stars 超过 5 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。",
+        f"我在 **{len(repositories)} 个公开仓库**中提交了 [**{total_prs} 个 PR**](https://github.com/search?q={all_public_search}&type=pullrequests)，其中 [**{total_merged} 个已合并**](https://github.com/search?q={merged_public_search}&type=pullrequests)。下表展示按 Stars 排名前 {len(ranked)} 的仓库；单仓 PR 数包含开启、已合并和未合并关闭的 PR。",
         "",
         "| 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |",
         "| --- | ---: | ---: | ---: | --- |",
