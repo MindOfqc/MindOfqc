@@ -37,20 +37,19 @@
 
 <!-- CONTRIBUTIONS:START -->
 
-我在 **20 个公开仓库**中提交了 [**244 个 PR**](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)，其中 [**119 个已合并**](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。
+我在 **20 个公开仓库**中提交了 [**244 个 PR**](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)，其中 [**119 个已合并**](https://github.com/search?q=is%3Apr+is%3Apublic+is%3Amerged+author%3AMindOfqc+-user%3AMindOfqc&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 且 Stars 超过 5 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。
 
 | 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |
 | --- | ---: | ---: | ---: | --- |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162,080 | [118](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AMindOfqc) | [75](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-28](https://github.com/langgenius/dify/pull/47411) |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,081 | [118](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AMindOfqc) | [75](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-28](https://github.com/langgenius/dify/pull/47411) |
 | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,014 | [13](https://github.com/langflow-ai/langflow/pulls?q=is%3Apr+author%3AMindOfqc) | [1](https://github.com/langflow-ai/langflow/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-12](https://github.com/langflow-ai/langflow/pull/16368) |
-| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,527 | [7](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3AMindOfqc) | [2](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-12](https://github.com/OpenHands/OpenHands/pull/19683) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,528 | [7](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3AMindOfqc) | [2](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-12](https://github.com/OpenHands/OpenHands/pull/19683) |
 | [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 47,700 | [11](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3AMindOfqc) | [2](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-13](https://github.com/AstrBotDevs/AstrBot/pull/11112) |
 | [trpc/trpc](https://github.com/trpc/trpc) | 40,909 | [6](https://github.com/trpc/trpc/pulls?q=is%3Apr+author%3AMindOfqc) | [5](https://github.com/trpc/trpc/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-10](https://github.com/trpc/trpc/pull/8034) |
 | [vbenjs/vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | 33,883 | [19](https://github.com/vbenjs/vue-vben-admin/pulls?q=is%3Apr+author%3AMindOfqc) | [19](https://github.com/vbenjs/vue-vben-admin/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-27](https://github.com/vbenjs/vue-vben-admin/pull/8536) |
 | [element-plus/element-plus](https://github.com/element-plus/element-plus) | 27,884 | [6](https://github.com/element-plus/element-plus/pulls?q=is%3Apr+author%3AMindOfqc) | [4](https://github.com/element-plus/element-plus/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-01](https://github.com/element-plus/element-plus/pull/25040) |
 | [dataease/dataease](https://github.com/dataease/dataease) | 24,751 | [11](https://github.com/dataease/dataease/pulls?q=is%3Apr+author%3AMindOfqc) | [9](https://github.com/dataease/dataease/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-07](https://github.com/dataease/dataease/pull/19712) |
 | [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20,340 | [11](https://github.com/eosphoros-ai/DB-GPT/pulls?q=is%3Apr+author%3AMindOfqc) | [1](https://github.com/eosphoros-ai/DB-GPT/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-10-28](https://github.com/eosphoros-ai/DB-GPT/pull/3330) |
-| [pplytas/good-webhooks](https://github.com/pplytas/good-webhooks) | 5 | [3](https://github.com/pplytas/good-webhooks/pulls?q=is%3Apr+author%3AMindOfqc) | [1](https://github.com/pplytas/good-webhooks/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-16](https://github.com/pplytas/good-webhooks/pull/171) |
 
 <sub>数据来自 GitHub 公开 PR，不含本人仓库；最近 PR 按创建时间计算，每周自动更新。更新于 2026-11-29（北京时间）。</sub>
 

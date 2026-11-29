@@ -16,6 +16,7 @@ README = ROOT / "README.md"
 START = "<!-- CONTRIBUTIONS:START -->"
 END = "<!-- CONTRIBUTIONS:END -->"
 SHANGHAI = timezone(timedelta(hours=8))
+MIN_DISPLAY_STARS = 5
 
 QUERY = """
 query($query: String!, $cursor: String) {
@@ -112,12 +113,16 @@ def render(prs, username):
         raise RuntimeError("No public contributions found; README was not changed")
     total_prs = sum(entry["count"] for entry in repositories.values())
     total_merged = sum(entry["merged"] for entry in repositories.values())
-    repositories_with_merges = [item for item in repositories.items() if item[1]["merged"] > 0]
+    repositories_with_merges = [
+        item
+        for item in repositories.items()
+        if item[1]["merged"] > 0 and item[1]["stars"] > MIN_DISPLAY_STARS
+    ]
     ranked = sorted(repositories_with_merges, key=lambda item: (-item[1]["stars"], -item[1]["count"], item[0].lower()))[:10]
     all_public_search = quote_plus(f"is:pr is:public author:{username} -user:{username}")
     merged_public_search = quote_plus(f"is:pr is:public is:merged author:{username} -user:{username}")
     lines = [
-        f"我在 **{len(repositories)} 个公开仓库**中提交了 [**{total_prs} 个 PR**](https://github.com/search?q={all_public_search}&type=pullrequests)，其中 [**{total_merged} 个已合并**](https://github.com/search?q={merged_public_search}&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。",
+        f"我在 **{len(repositories)} 个公开仓库**中提交了 [**{total_prs} 个 PR**](https://github.com/search?q={all_public_search}&type=pullrequests)，其中 [**{total_merged} 个已合并**](https://github.com/search?q={merged_public_search}&type=pullrequests)。下表仅展示至少有 1 个已合并 PR 且 Stars 超过 5 的仓库，并按 Stars 排名前 10；单仓 PR 数包含开启、已合并和未合并关闭的 PR。",
         "",
         "| 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |",
         "| --- | ---: | ---: | ---: | --- |",
