@@ -38,6 +38,29 @@
 
 面向 GitHub 研发协作的 AI 工作台，围绕 Issue 分诊、PR Review 和 CI 排查组织工具与 Agent 工作流，并结合项目知识检索与可追溯的执行过程。
 
+## <img src="https://raw.githubusercontent.com/MindOfqc/MindOfqc/main/assets/icons/contributions.svg" width="36" height="36" alt="" /> 开源贡献
+
+<!-- CONTRIBUTIONS:START -->
+
+我向以下公开仓库提交过 PR，按 Stars 排序展示前 10 个。PR 数包含开启、已合并和未合并关闭的 PR；已合并数单独列出。
+
+| 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |
+| --- | ---: | ---: | ---: | --- |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162,068 | [118](https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3AMindOfqc) | [74](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-28](https://github.com/langgenius/dify/pull/47411) |
+| [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | 157,012 | [13](https://github.com/langflow-ai/langflow/pulls?q=is%3Apr+author%3AMindOfqc) | [1](https://github.com/langflow-ai/langflow/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-12](https://github.com/langflow-ai/langflow/pull/16368) |
+| [ant-design/ant-design](https://github.com/ant-design/ant-design) | 100,418 | [4](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+author%3AMindOfqc) | [0](https://github.com/ant-design/ant-design/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-04](https://github.com/ant-design/ant-design/pull/59791) |
+| [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) | 94,520 | [7](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3AMindOfqc) | [2](https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-12](https://github.com/OpenHands/OpenHands/pull/19683) |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81,011 | [7](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+author%3AMindOfqc) | [0](https://github.com/hoppscotch/hoppscotch/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-10-27](https://github.com/hoppscotch/hoppscotch/pull/6748) |
+| [mem0ai/mem0](https://github.com/mem0ai/mem0) | 69,596 | [2](https://github.com/mem0ai/mem0/pulls?q=is%3Apr+author%3AMindOfqc) | [0](https://github.com/mem0ai/mem0/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-10-26](https://github.com/mem0ai/mem0/pull/7739) |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | 61,345 | [7](https://github.com/crewAIInc/crewAI/pulls?q=is%3Apr+author%3AMindOfqc) | [0](https://github.com/crewAIInc/crewAI/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-10-30](https://github.com/crewAIInc/crewAI/pull/8805) |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 47,694 | [11](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+author%3AMindOfqc) | [2](https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-13](https://github.com/AstrBotDevs/AstrBot/pull/11112) |
+| [trpc/trpc](https://github.com/trpc/trpc) | 40,909 | [6](https://github.com/trpc/trpc/pulls?q=is%3Apr+author%3AMindOfqc) | [5](https://github.com/trpc/trpc/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-10](https://github.com/trpc/trpc/pull/8034) |
+| [vbenjs/vue-vben-admin](https://github.com/vbenjs/vue-vben-admin) | 33,884 | [19](https://github.com/vbenjs/vue-vben-admin/pulls?q=is%3Apr+author%3AMindOfqc) | [19](https://github.com/vbenjs/vue-vben-admin/pulls?q=is%3Apr+is%3Amerged+author%3AMindOfqc) | [2026-11-27](https://github.com/vbenjs/vue-vben-admin/pull/8536) |
+
+<sub>数据来自 GitHub 公开 PR，不含本人仓库；最近 PR 按创建时间计算，每周自动更新。更新于 2026-11-29（北京时间）。</sub>
+
+<!-- CONTRIBUTIONS:END -->
+
 ## <img src="https://raw.githubusercontent.com/MindOfqc/MindOfqc/main/assets/icons/skills.svg" width="36" height="36" alt="" /> 技术方向
 
 <p align="center">
