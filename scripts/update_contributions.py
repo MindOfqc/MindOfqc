@@ -110,9 +110,13 @@ def render(prs, username):
             entry["last"] = pr
     if not repositories:
         raise RuntimeError("No public contributions found; README was not changed")
+    total_prs = sum(entry["count"] for entry in repositories.values())
+    total_merged = sum(entry["merged"] for entry in repositories.values())
     ranked = sorted(repositories.items(), key=lambda item: (-item[1]["stars"], -item[1]["count"], item[0].lower()))[:10]
+    all_public_search = quote_plus(f"is:pr is:public author:{username} -user:{username}")
+    merged_public_search = quote_plus(f"is:pr is:public is:merged author:{username} -user:{username}")
     lines = [
-        "我向以下公开仓库提交过 PR，按 Stars 排序展示前 10 个。PR 数包含开启、已合并和未合并关闭的 PR；已合并数单独列出。",
+        f"我在 **{len(repositories)} 个公开仓库**中提交了 [**{total_prs} 个 PR**](https://github.com/search?q={all_public_search}&type=pullrequests)，其中 [**{total_merged} 个已合并**](https://github.com/search?q={merged_public_search}&type=pullrequests)。下表按 Stars 展示前 10 个仓库；单仓 PR 数包含开启、已合并和未合并关闭的 PR。",
         "",
         "| 开源仓库 | Stars | PR 数 | 已合并 | 最近 PR |",
         "| --- | ---: | ---: | ---: | --- |",
@@ -130,7 +134,7 @@ def render(prs, username):
         )
     date = datetime.now(SHANGHAI).date()
     lines.extend(["", f"<sub>数据来自 GitHub 公开 PR，不含本人仓库；最近 PR 按创建时间计算，每周自动更新。更新于 {date}（北京时间）。</sub>"])
-    return "\n".join(lines), len(prs), len(repositories)
+    return "\n".join(lines), total_prs, total_merged, len(repositories)
 
 
 def main():
@@ -140,13 +144,13 @@ def main():
     current = README.read_text(encoding="utf-8")
     if current.count(START) != 1 or current.count(END) != 1 or current.index(START) > current.index(END):
         raise RuntimeError("Contribution section markers are missing or ambiguous")
-    table, pr_count, repo_count = render(collect_prs(get_token(), username), username)
+    table, pr_count, merged_count, repo_count = render(collect_prs(get_token(), username), username)
     start = current.index(START) + len(START)
     end = current.index(END)
     updated = current[:start] + "\n\n" + table + "\n\n" + current[end:]
     if updated != current:
         README.write_text(updated, encoding="utf-8", newline="\n")
-    print(f"Processed {pr_count} public PRs across {repo_count} repositories")
+    print(f"Processed {pr_count} public PRs across {repo_count} repositories ({merged_count} merged)")
 
 
 if __name__ == "__main__":
